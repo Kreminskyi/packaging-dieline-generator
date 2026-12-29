@@ -1,0 +1,7 @@
+{
+  "name": "packaging-dieline-generator",
+  "version": "0.13.2",
+  "description": "Generates packaging dielines. Get SVG and DXF dieline download links and a 3D preview from length, width, height and box style.",
+  "author": { "name": "Roman Kreminskyi" },
+  "icon": "./icon.png"
+}

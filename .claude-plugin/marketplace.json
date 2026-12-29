@@ -1,0 +1,7 @@
+{
+  "name": "roman-dieline-tools",
+  "owner": { "name": "Roman Kreminskyi" },
+  "plugins": [
+    { "name": "packaging-dieline-generator", "source": "./" }
+  ]
+}

@@ -9,4 +9,3 @@ claude plugin marketplace add kreminskyi/packaging-dieline-generator
 claude plugin install packaging-dieline-generator@roman-dieline-tools
 ```
 
-Check dimensions and make a test fold before production.
